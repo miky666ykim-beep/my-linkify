@@ -1,0 +1,6 @@
+{
+  "name": "Linkify - Bio Link Builder & Analytics",
+  "description": "Crea e personalizza la tua pagina link in stile Linktree con temi unici, icone, anteprima in tempo reale, analytics dettagliati e guida al deployment su GitHub e Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
