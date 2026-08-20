@@ -1,0 +1,43 @@
+# OpenMontage project: Snow falling over city
+# File: openmontage/snow_city_project.yaml
+# Defaults: 1920x1080, 30s, realistic light snow
+
+resolution: [1920, 1080]
+fps: 30
+duration: 30
+output: outputs/snow_city_30s.mov
+
+layers:
+  - id: background
+    type: image
+    source: assets/city.jpg
+    fit: cover
+    opacity: 1
+
+  - id: snow
+    type: particles
+    generator: snow
+    # Number of particles visible at once (tweak if you want heavier/lighter snowfall)
+    count: 400
+    # particle size in pixels (min, max)
+    size_range: [2, 6]
+    # fall speed in pixels/second (min, max)
+    speed_range: [80, 200]
+    # fall direction in degrees (90 = straight down)
+    direction: 85
+    # horizontal sway amplitude in pixels
+    sway: 30
+    # slight gaussian blur to make snow look softer
+    blur: 1.5
+    # enable depth simulation (smaller = further away)
+    depth: true
+    opacity: 0.9
+    blend: screen
+    motion_blur: 0.2
+
+render:
+  engine: openmontage
+  codec: libx264
+  pixel_format: yuv420p
+  preset: medium
+  crf: 18
